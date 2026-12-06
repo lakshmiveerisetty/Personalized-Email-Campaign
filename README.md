@@ -42,6 +42,7 @@ The application validates email addresses, removes duplicate recipients, sends p
 
 ## Project Architecture
 
+```text
 Client (Swagger / Postman)
           |
           v
@@ -55,7 +56,7 @@ Client (Swagger / Postman)
           |
           v
         MySQL
-
+```
 ## CSV File Format
 
 Example:
