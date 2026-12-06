@@ -33,9 +33,28 @@ The application validates email addresses, removes duplicate recipients, sends p
 - Pagination and sorting.
 - API documentation using Swagger UI.
 
+## Future Enhancements
+
+- Schedule email campaigns.
+- Add email templates.
+- Support campaign attachments.
+- Implement user authentication and authorization.
+
 ## Project Architecture
 
-Controller → Service → Utility / Repository → MySQL
+Client (Swagger / Postman)
+          |
+          v
+      Controller
+          |
+          v
+       Service
+          |
+          v
+ Utility / Repository
+          |
+          v
+        MySQL
 
 ## CSV File Format
 
